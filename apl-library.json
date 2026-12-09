@@ -1,20 +1,20 @@
 {
-  "name": "s2dl",
-  "package": "s2dl",
-  "version": "1.0.0",
-  "title": "مكتبة s2dl — مكتبة s2dl للغة APL للغة APL",
-  "description": "مكتبة s2dl للغة APL. كلمات عربية للغة APL تلف حزمة s2dl.",
-  "entry": "s2dl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "s2dl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "s2dl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-s2dl"
+ "name": "s2dl",
+ "package": "s2dl",
+ "version": "1.0.0",
+ "title": "مكتبة s2dl للغة APL",
+ "description": "مكتبة s2dl للغة APL. كلمات عربية للغة APL تلف حزمة s2dl.",
+ "entry": "s2dl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "s2dl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "s2dl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-s2dl"
 }
