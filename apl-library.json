@@ -3,7 +3,7 @@
  "package": "s2dl",
  "version": "1.0.0",
  "title": "مكتبة s2dl للغة APL",
- "description": "مكتبة s2dl للغة APL. كلمات عربية للغة APL تلف حزمة s2dl.",
+ "description": "تنزيل صور Sentinel-2 الفضائية بأسماء عربية: الروابط والمستويات.",
  "entry": "s2dl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
